@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #3434be;
+  padding: 1rem 3rem;
+  color: white;
+}
